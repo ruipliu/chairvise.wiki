@@ -10,6 +10,8 @@ Frontend: Vue.js, VueX, IndexedDB, Chart.js, Node.js, npm.
 
 Backend: Java, Spring Boot, Maven, MySQL
 
-# Codebase Overview
+To quickly pick up the technical stack, you may refer to the official sites of these components.
 
-This section is for quickly picking up the code base.
+# Functionalities
+
+The functionalities of ChairVisE 4.0 contain conference and presentation management, which uses IndexedDB for frontend data storage and processing, MySQL database for data backup.
