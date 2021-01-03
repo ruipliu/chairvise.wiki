@@ -9,3 +9,7 @@ The new version contains less functionality but direct user workflow. The data s
 Frontend: Vue.js, VueX, IndexedDB, Chart.js, Node.js, npm.
 
 Backend: Java, Spring Boot, Maven, MySQL
+
+# Codebase Overview
+
+This section is for quickly picking up the code base.
