@@ -14,4 +14,12 @@ To quickly pick up the technical stack, you may refer to the official sites of t
 
 # Functionalities
 
-The functionalities of ChairVisE 4.0 contain conference and presentation management, which uses IndexedDB for frontend data storage and processing, MySQL database for data backup.
+The functionalities of ChairVisE 4.0 contain conference management, presentation management and chairhub, which use IndexedDB for frontend data storage and processing and MySQL database for data backup.
+
+## Conference Management
+
+Conference is the atomic unit to manage the dataset. One conference could have a name and a year values and contains one set of conference record including author, submission and review. The sample data record can be found in data folder. In this version, all of the record columns will be saved in the backend, but only the ones needed to be visualized will be processed in IndexedDB.
+
+## Presentation Management
+
+A presentation contains a set of visualization and belongs to a conference. In this version the conference of a presentation cannot be changed, which means that we cannot assign a new data sources in a existed presentation unless update the 
